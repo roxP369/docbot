@@ -1,0 +1,3 @@
+SUPABASE_URL=https://fgvmyfahajygoxyxicer.supabase.co
+SUPABASE_KEY =sb_publishable_1scpxHDJNrBWCdggqU7j8w_a6R5l0_j
+
